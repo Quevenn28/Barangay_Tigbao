@@ -1,0 +1,23 @@
+Cash only payment setup
+
+New certificate requests use the local SIMULATED / TEST ONLY QR workflow. Historical cash and transfer records are retained for review.
+
+Setup
+Apply `migrations/simulated-qr-payments.sql` once after the existing payment migrations. Full QR setup and local-network scanning notes are in `docs/simulated-qr-payments-setup.md`.
+
+Residents
+Residents scan the QR from My Requests → Payment details and select a test result. No money is collected. Payment remains pending until the Treasurer confirms it.
+
+Treasurer
+Open Payments and review the SIMULATED / TEST ONLY payment queue. Confirm or reject with remarks. Confirmation is required before Secretary processing. Legacy cash collection and Treasurer-managed reversals remain available for existing requests.
+
+Privacy and hosting
+Payment records remain in the ledger and are available to authorized staff.
+
+Existing requests
+Historical non-cash requests remain in the database for reconciliation and cannot be confirmed through the cash payment queue. Review historical payment records before collecting cash for those requests.
+
+Tests
+tests/manual-gcash.php covers amounts, permissions, review transitions, duplicate protection and processing gates. tests/http-bank-payments.php runs the existing HTTP suites plus bank instructions, PDF uploads, executable/oversized rejection, review attribution, repeated verification and reference-reuse protection. Use only the isolated fixture database on port 3307 for these tests.
+
+QR selection opens a scan dialog. The resident receives an in-app payment acknowledgement after Treasurer confirmation, with print/save-as-PDF support. Scanning alone cannot notify the system of a transfer without a provider integration. Secretary staff own request verification, preparation and release; Captain payment/processing views are read-only and Activity Logs show their audited actions.

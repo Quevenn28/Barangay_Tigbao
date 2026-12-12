@@ -1,0 +1,42 @@
+<?php
+if (PHP_SAPI!=='cli') exit;
+require __DIR__.'/../app/bootstrap.php';
+if (!str_starts_with(DB_NAME,'barangayconnect_test_') || DB_PORT!==3307) throw new RuntimeException('Use the isolated test database.');
+$checks=0;
+function sim_check(bool $ok,string $label): void { global $checks; if(!$ok) throw new RuntimeException('FAIL: '.$label); $checks++; }
+function sim_denied(callable $fn,string $label): void { try { $fn(); } catch(InvalidArgumentException $e) { sim_check(true,$label); return; } throw new RuntimeException('FAIL: '.$label); }
+$resident=Database::fetchOne("SELECT r.* FROM residents r JOIN resident_masterlist m ON m.account_id=r.id WHERE r.is_active=1 AND m.verification_status='verified' AND m.residency_status='active' LIMIT 1");
+$treasurer=Database::fetchOne("SELECT * FROM admin_users WHERE role='treasurer' AND is_active=1 ORDER BY admin_id LIMIT 1");
+$secretary=Database::fetchOne("SELECT * FROM admin_users WHERE role='secretary' AND is_active=1 ORDER BY admin_id LIMIT 1");
+if (!$resident || !$treasurer || !$secretary) throw new RuntimeException('Fixture requires an active verified resident, Treasurer and Secretary.');
+$input=['request_for'=>'myself','certificate_type'=>'barangay_clearance','purpose'=>'Simulated QR payment test','payment_method'=>'simulated_qr'];
+$requestId=create_certificate_request($resident,$input,null,generate_tracking('CERT'));
+$intent=Database::fetchOne('SELECT * FROM simulated_payment_intents WHERE request_id=?',[$requestId]);
+sim_check($intent && preg_match('/^[a-f0-9]{64}$/D',$intent['payment_token']) && str_contains($intent['qr_svg'],'<svg'),'Unique secure QR intent generated');
+sim_check(simulated_payment_intent_by_token($intent['payment_token'])['request_id']===$requestId,'QR token resolves to its own payment page data');
+sim_check(simulate_payment($intent['payment_token'],'failed')==='failed','Failed simulation recorded');
+sim_check(Database::fetchOne('SELECT payment_status FROM certificate_requests WHERE request_id=?',[$requestId])['payment_status']==='pending','Failed simulation does not clear payment');
+sim_check(simulate_payment($intent['payment_token'],'success')==='awaiting_review','Successful test waits for Treasurer');
+$attempt=Database::fetchOne("SELECT * FROM simulated_payment_attempts WHERE intent_id=? AND transaction_status='awaiting_review'",[$intent['intent_id']]);
+sim_check($attempt && $attempt['resident_id']===$resident['id'] && $attempt['amount']===$intent['amount'] && $attempt['payment_reference']===$intent['payment_reference'],'Complete payment attempt ledger recorded');
+Database::query("UPDATE simulated_payment_attempts SET amount=amount+1,payment_reference='TAMPERED' WHERE payment_id=?",[(int)$attempt['payment_id']]);
+$protected=Database::fetchOne('SELECT amount,payment_reference FROM simulated_payment_attempts WHERE payment_id=?',[(int)$attempt['payment_id']]);
+sim_check($protected['amount']===$intent['amount'] && $protected['payment_reference']===$intent['payment_reference'],'Database prevents amount and reference modification');
+sim_denied(fn()=>simulate_payment($intent['payment_token'],'success'),'Duplicate successful simulation blocked');
+sim_denied(fn()=>process_certificate($requestId,$secretary,['status'=>'processing']),'Secretary blocked before Treasurer confirmation');
+sim_check(!payment_cleared(['fee_due'=>$intent['amount'],'verification_status'=>'verified','payment_status'=>'confirmed','payment_method'=>'simulated_qr','simulated_treasurer_confirmed_at'=>null]),'Print clearance blocks simulated payment without explicit Treasurer confirmation');
+review_simulated_payment((int)$attempt['payment_id'],$treasurer,['decision'=>'confirm','remarks'=>'Test Treasurer confirmation']);
+$confirmed=Database::fetchOne('SELECT payment_status,simulated_treasurer_confirmed_at,simulated_treasurer_id FROM certificate_requests WHERE request_id=?',[$requestId]);
+sim_check($confirmed['payment_status']==='confirmed' && $confirmed['simulated_treasurer_confirmed_at']!==null && (int)$confirmed['simulated_treasurer_id']===(int)$treasurer['admin_id'],'Treasurer confirmation and actor recorded');
+sim_check(Database::count("SELECT COUNT(*) FROM payment_transactions WHERE request_id=? AND method='simulated_qr'",[$requestId])===1,'Confirmed simulation enters existing payment ledger once');
+process_certificate($requestId,$secretary,['status'=>'processing']);
+sim_check(Database::fetchOne('SELECT status FROM certificate_requests WHERE request_id=?',[$requestId])['status']==='processing','Secretary can process after Treasurer confirmation');
+sim_check(Database::count("SELECT COUNT(*) FROM staff_notifications WHERE request_id=? AND role='secretary' AND title='Certificate ready for processing'",[$requestId])===1,'Secretary receives ready notification');
+$request2=create_certificate_request($resident,$input,null,generate_tracking('CERT'));
+$intent2=Database::fetchOne('SELECT * FROM simulated_payment_intents WHERE request_id=?',[$request2]);
+simulate_payment($intent2['payment_token'],'success');
+$attempt2=Database::fetchOne("SELECT * FROM simulated_payment_attempts WHERE intent_id=? AND transaction_status='awaiting_review'",[$intent2['intent_id']]);
+review_simulated_payment((int)$attempt2['payment_id'],$treasurer,['decision'=>'reject','remarks'=>'Test rejection reason']);
+$notice=Database::fetchOne("SELECT message FROM notifications WHERE resident_id=? AND title='Simulated payment rejected' ORDER BY notification_id DESC LIMIT 1",[$resident['id']]);
+sim_check($notice && str_contains($notice['message'],'Test rejection reason'),'Treasurer rejection reason reaches resident');
+echo "PASS: $checks simulated QR payment checks.\n";

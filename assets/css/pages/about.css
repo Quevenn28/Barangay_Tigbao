@@ -1,0 +1,23 @@
+.about-section { background: var(--surface); scroll-margin-top: 90px; }
+.about-eyebrow { color: var(--primary-dark); text-transform: uppercase; font-size: .75rem; letter-spacing: .14em; font-weight: 800; margin-bottom: .65rem; }
+.about-mission { font-size: clamp(1.4rem, 2.3vw, 1.9rem); font-weight: 800; line-height: 1.25; margin-bottom: 1.5rem; }
+.about-community-panel { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 1rem; min-height: 320px; padding: 2rem; border-radius: 18px; background: radial-gradient(circle at 15% 10%, #96e6a250, transparent 60%), linear-gradient(135deg, #173d25, #287f42); text-align: center; color: #fff; margin-bottom: 1.5rem; }
+.about-community-panel img { border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 7px #ffffff15; }
+.about-community-panel strong { font-size: 1.6rem; line-height: 1.3; }
+.about-community-panel > span { font-size: .8rem; }
+.about-service-icons { display: flex; gap: 2rem; font-size: 1.7rem; color: #c8f5d1; }
+.about-description { line-height: 1.8; font-size: .95rem; }
+.about-guide-title { font-size: clamp(1.4rem, 2.3vw, 1.9rem); line-height: 1.25; font-style: italic; font-weight: 700; color: var(--muted); margin-bottom: 1.5rem; }
+.about-steps { list-style: none; margin: 0 0 2rem; padding: 0; }
+.about-steps li { display: flex; align-items: flex-start; gap: .7rem; margin-bottom: 1rem; font-size: .95rem; line-height: 1.65; }
+.about-steps li > i { color: var(--primary-dark); flex-shrink: 0; font-size: 1.15rem; }
+.about-steps strong { font-weight: 600; }
+.about-portal-card { padding: 2rem; border-radius: 18px; background: linear-gradient(125deg, #216e35, #153e24); color: #fff; text-align: center; }
+.about-portal-brand { display: flex; align-items: center; justify-content: center; gap: .8rem; text-align: left; font-weight: 800; font-size: .9rem; }
+.about-portal-brand img { border-radius: 50%; }
+.about-portal-brand small { display: block; font-size: .6rem; letter-spacing: .15em; }
+.about-portal-icon { display: block; font-size: 3.5rem; color: #c8f5d1; margin: .5rem 0; }
+.about-portal-card h4 { font-size: 1.5rem; font-weight: 800; }
+.about-portal-card p { font-size: .85rem; color: #deeee2; }
+.about-section a:focus-visible { outline: 3px solid var(--primary-dark); outline-offset: 4px; }
+@media (max-width: 575.98px) { .about-community-panel, .about-portal-card { padding: 1.5rem; } }

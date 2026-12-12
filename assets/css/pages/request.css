@@ -1,0 +1,155 @@
+.certificate-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, rgba(67, 189, 75, 0.22), transparent 34rem), linear-gradient(135deg, #15291d 0%, #246338 60%, #318044 100%);
+  color: var(--text);
+}
+
+[data-bs-theme="dark"] .certificate-page {
+  background: radial-gradient(circle at top left, rgba(67, 189, 75, 0.12), transparent 34rem), linear-gradient(135deg, #0d1a12 0%, #173b23 60%, #20502e 100%);
+}
+
+.request-banner {
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  background: radial-gradient(circle at 85% 20%, rgba(67, 189, 75, 0.18), transparent 16rem), linear-gradient(120deg, #15291d, #246338);
+  color: #fff;
+}
+
+.request-banner .text-muted {
+  color: #deeee2 !important;
+}
+
+.request-banner .btn-outline-secondary,
+.request-banner .theme-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.request-banner .btn-outline-secondary:hover,
+.request-banner .theme-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.request-banner a:focus-visible,
+.request-banner button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.request-form .card,
+.request-form .form-control,
+.request-form .form-select,
+.request-form .cert-card {
+  color: var(--text);
+  background-color: var(--surface);
+}
+
+.request-form .form-label,
+.request-form legend,
+.request-form h6 {
+  color: var(--text);
+}
+
+.request-form .form-text,
+.request-form .form-control::placeholder {
+  color: var(--muted);
+}
+
+.request-form #fee_info {
+  color: var(--text);
+  background: var(--primary-light);
+}
+
+[data-bs-theme="dark"] .request-form .cert-icon {
+  color: var(--primary-dark) !important;
+  background: var(--primary-light) !important;
+}
+
+@media (max-width: 575.98px) {
+  .request-banner {
+    flex-wrap: wrap;
+    padding: 1rem;
+    gap: 0.75rem !important;
+  }
+
+  .request-banner > div {
+    flex: 1 1 130px;
+    min-width: 0;
+  }
+
+  .request-banner h4 { font-size: 1.1rem; }
+}
+
+.cert-card {
+  display: block;
+  height: 100%;
+  padding: 1.25rem;
+  cursor: pointer;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.cert-card:hover {
+  border-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.cert-input:checked + .cert-card {
+  background: var(--primary-light);
+  border-color: var(--primary-dark);
+}
+
+.cert-input:focus-visible + .cert-card {
+  box-shadow: 0 0 0 3px rgba(67, 189, 75, 0.2);
+}
+
+.cert-icon {
+  display: flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+  font-size: 1.2rem;
+  border-radius: 12px;
+}
+
+.cert-title {
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.cert-fee {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.request-form .form-control,
+.request-form .form-select {
+  padding: 0.65rem 1rem;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+}
+
+.request-readonly {
+  background: var(--bg) !important;
+}
+
+.btn-submit {
+  color: #ffffff;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  border: 0;
+  border-radius: 12px;
+}

@@ -1,0 +1,9 @@
+[Sat Dec 12 08:14:32 2026] PHP 8.2.12 Development Server (http://127.0.0.1:8774) started
+[Sat Dec 12 08:14:39 2026] PHP 8.2.12 Development Server (http://127.0.0.1:8774) started
+[Sat Dec 12 08:14:41 2026] 127.0.0.1:52691 Accepted
+[Sat Dec 12 08:14:41 2026] 127.0.0.1:52691 [200]: GET /simulated-payment.php?t=e31302ad50b2cff832ef247081e0a4151bb85ab15195fb4c8dd7c484e75d525a
+[Sat Dec 12 08:14:41 2026] 127.0.0.1:52691 Closing
+[Sat Dec 12 08:19:38 2026] PHP 8.2.12 Development Server (http://127.0.0.1:8774) started
+[Sat Dec 12 08:19:40 2026] 127.0.0.1:50195 Accepted
+[Sat Dec 12 08:19:40 2026] 127.0.0.1:50195 [200]: GET /simulated-payment.php?t=0b8f5440a6ac277ca58b5f5053f1c09f1420976c771d5ae8e9055c2bd9fbdca8
+[Sat Dec 12 08:19:40 2026] 127.0.0.1:50195 Closing

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Treasurer dashboard – BarangayConnect</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="http://127.0.0.1:8769/assets/css/style.css"><link rel="stylesheet" href="http://127.0.0.1:8769/assets/css/layouts/admin.css">
+<style>.workflow-form{display:flex;gap:.65rem;flex-wrap:wrap;align-items:end}.workflow-form label{display:block;font-size:.875rem}.workflow-form input,.workflow-form select,.workflow-form textarea{max-width:100%}.table td{vertical-align:middle}.workflow-card{background:var(--surface,#fff);border:1px solid var(--border,#dce8d7);border-radius:14px;padding:1.25rem;margin-bottom:1rem}</style>
+</head><body><aside class="admin-sidebar" id="adminSidebar" aria-label="Administration sidebar" data-sidebar>
+  <div class="admin-sidebar-header">
+    <a href="dashboard.php" class="sidebar-brand" aria-label="BarangayConnect admin dashboard">
+      <img src="http://127.0.0.1:8769/assets/img/Barangay tigbao logo.jpg" alt="" class="brand-logo brand-logo-sm">
+      <span class="admin-brand-copy">
+        <span class="brand-name">BarangayConnect</span>
+        <span class="brand-context">Admin Portal</span>
+      </span>
+    </a>
+    <button
+      class="admin-sidebar-close"
+      type="button"
+      aria-label="Close administration navigation"
+      aria-controls="adminSidebar"
+      data-sidebar-close
+    >
+      <i class="bi bi-x-lg" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <nav class="admin-nav" aria-label="Administration navigation">
+          <section class="admin-nav-section" aria-labelledby="admin-nav-overview">
+        <h2 class="nav-sec" id="admin-nav-overview">Treasurer</h2>
+        <ul class="admin-nav-list">
+                                  <li>
+              <a
+                class="nav-link-item active"
+                href="payments.php"
+                aria-current="page"              >
+                <i class="bi bi-grid-1x2" aria-hidden="true"></i>
+                <span>Treasurer Dashboard</span>
+                              </a>
+            </li>
+                                  <li>
+              <a
+                class="nav-link-item"
+                href="payment-settings.php"
+                              >
+                <i class="bi bi-qr-code" aria-hidden="true"></i>
+                <span>Payment instructions</span>
+                              </a>
+            </li>
+                  </ul>
+      </section>
+          <section class="admin-nav-section" aria-labelledby="admin-nav-system">
+        <h2 class="nav-sec" id="admin-nav-system">Account</h2>
+        <ul class="admin-nav-list">
+                                  <li>
+              <a
+                class="nav-link-item"
+                href="logout.php"
+                              >
+                <i class="bi bi-box-arrow-right" aria-hidden="true"></i>
+                <span>Sign Out</span>
+                              </a>
+            </li>
+                  </ul>
+      </section>
+      </nav>
+</aside>
+<main class="main"><div class="topbar d-flex align-items-center gap-3"><button class="btn d-md-none" data-sidebar-toggle aria-label="Open navigation"><i class="bi bi-list"></i></button><h1 class="h5 mb-0">Treasurer dashboard</h1><span class="ms-auto">Treasurer · Treasurer Test</span></div><div class="page">
+<details class="workflow-card" open><summary class="fw-bold">Recent request and payment notifications</summary>
+<p class="mt-2 mb-2"><strong>New certificate request</strong> · 2026-12-03 14:31:27<br>CERT-2026-9E1E6DD133 submitted. Payment method: gcash. <a href="?q=CERT-2026-9E1E6DD133">View request</a></p><p class="mt-2 mb-2"><strong>New certificate request</strong> · 2026-12-03 14:31:27<br>CERT-2026-AF94A052E1 submitted. Payment method: cash. <a href="?q=CERT-2026-AF94A052E1">View request</a></p><p class="mt-2 mb-2"><strong>Certificate status updated</strong> · 2026-12-03 14:30:21<br>CERT-2026-D641891DF6: Processing. <a href="?q=CERT-2026-D641891DF6">View request</a></p><p class="mt-2 mb-2"><strong>New certificate request</strong> · 2026-12-03 14:30:21<br>CERT-2026-77EEE08A13 submitted. Payment method: gcash. <a href="?q=CERT-2026-77EEE08A13">View request</a></p><p class="mt-2 mb-2"><strong>GCash Verified</strong> · 2026-12-03 14:30:21<br>CERT-2026-D641891DF6 payment Verified. <a href="?q=CERT-2026-D641891DF6">View request</a></p><p class="mt-2 mb-2"><strong>GCash awaiting verification</strong> · 2026-12-03 14:30:21<br>CERT-2026-D641891DF6 has a payment submission to review. <a href="?q=CERT-2026-D641891DF6">View request</a></p><p class="mt-2 mb-2"><strong>GCash Rejected</strong> · 2026-12-03 14:30:21<br>CERT-2026-D641891DF6 payment Rejected. <a href="?q=CERT-2026-D641891DF6">View request</a></p><p class="mt-2 mb-2"><strong>GCash awaiting verification</strong> · 2026-12-03 14:30:21<br>CERT-2026-D641891DF6 has a payment submission to review. <a href="?q=CERT-2026-D641891DF6">View request</a></p><p class="mt-2 mb-2"><strong>New certificate request</strong> · 2026-12-03 14:30:21<br>CERT-2026-D641891DF6 submitted. Payment method: gcash. <a href="?q=CERT-2026-D641891DF6">View request</a></p><p class="mt-2 mb-2"><strong>Certificate status updated</strong> · 2026-12-03 14:30:21<br>CERT-2026-CE7EF0665C: Processing. <a href="?q=CERT-2026-CE7EF0665C">View request</a></p><small class="text-muted">Refresh this dashboard to see new activity.</small></details>
+<div class="workflow-card"><h2 class="h5">Today’s receipts recorded by you: PHP 300.00 (5)</h2><p>Confirm cash received and record the official receipt number. For GCash, verify the actual incoming transaction in the receiving account before confirming a submission. A screenshot alone is not proof of receipt. Reversals remain separately documented. Reversed today: PHP 50.00; net collections: PHP 250.00.</p><form class="workflow-form"><label>Search reference or requester<input name="q" class="form-control" value=""></label><button class="btn btn-primary">Search</button></form></div>
+<p><a class="btn btn-outline-primary" href="payment-settings.php">Payment instructions / receiving accounts</a></p><h2 class="h5">Pending payments</h2>
+<section class="workflow-card"><h3 class="h6">CERT-2026-03A94066DC · Barangay Clearance · PHP 75.00</h3><p>Requester: Requester Resident (#4) · Beneficiary: Requester Resident (TEST-REQ) · cash / Pending / Verification: verified</p>
+<form method="post" class="workflow-form" data-confirm="Confirm that cash was actually received and the official receipt is correct?">
+<input type="hidden" name="bc_csrf_token" value="c68d7a5611b592e0cf53379447ab9af227193ec8f4eb24f8088b10400fec8ed5"><input type="hidden" name="action" value="confirm"><input type="hidden" name="request_id" value="6"><label>Amount received<input class="form-control" name="amount" type="number" min="0.01" step="0.01" required></label><label>Official receipt number<input class="form-control" name="receipt_reference" required maxlength="100"></label><label>Remarks<input class="form-control" name="remarks" maxlength="1000"></label><label><input type="checkbox" name="received" value="1" required> I verified actual cash receipt</label><button class="btn btn-primary">Confirm payment</button></form>
+</section><section class="workflow-card"><h3 class="h6">CERT-2026-77EEE08A13 · Barangay Clearance · PHP 75.00</h3><p>Requester: Requester Resident (#4) · Beneficiary: Requester Resident (TEST-REQ) · gcash / Pending / Verification: verified</p>
+<p>A historical provider attempt exists. Reconcile that transaction before accepting another payment. This dashboard uses manual verification only.</p></section><section class="workflow-card"><h3 class="h6">CERT-2026-AF94A052E1 · Barangay Clearance · PHP 75.00</h3><p>Requester: Requester Resident (#4) · Beneficiary: Requester Resident (TEST-REQ) · cash / Pending / Verification: verified</p>
+<form method="post" class="workflow-form" data-confirm="Confirm that cash was actually received and the official receipt is correct?">
+<input type="hidden" name="bc_csrf_token" value="c68d7a5611b592e0cf53379447ab9af227193ec8f4eb24f8088b10400fec8ed5"><input type="hidden" name="action" value="confirm"><input type="hidden" name="request_id" value="12"><label>Amount received<input class="form-control" name="amount" type="number" min="0.01" step="0.01" required></label><label>Official receipt number<input class="form-control" name="receipt_reference" required maxlength="100"></label><label>Remarks<input class="form-control" name="remarks" maxlength="1000"></label><label><input type="checkbox" name="received" value="1" required> I verified actual cash receipt</label><button class="btn btn-primary">Confirm payment</button></form>
+</section><section class="workflow-card"><h3 class="h6">CERT-2026-9E1E6DD133 · Barangay Clearance · PHP 75.00</h3><p>Requester: Requester Resident (#4) · Beneficiary: Requester Resident (TEST-REQ) · gcash / Pending / Verification: verified</p>
+<p>A historical provider attempt exists. Reconcile that transaction before accepting another payment. This dashboard uses manual verification only.</p></section><a class="btn btn-sm btn-outline-secondary" href="?q=&amp;page=1">1</a><h2 class="h5 mt-4">All payment submissions</h2>
+<div class="workflow-card table-responsive"><table class="table"><thead><tr><th>Request / method</th><th>Reference / amount</th><th>Status</th><th>Submitted / reviewed</th><th>Verifier / reason</th><th>Receipt</th></tr></thead><tbody>
+<tr><td>CERT-2026-D641891DF6<br>GCash</td><td>1234567890000010<br>PHP 75.00</td><td>Verified</td><td>2026-12-03 14:30:21<br>2026-12-03 14:30:21</td><td>Treasurer Test<br></td><td><a href="../payment-proof.php?id=2" target="_blank" rel="noopener">View receipt</a></td></tr><tr><td>CERT-2026-D641891DF6<br>GCash</td><td>1234567890000010<br>PHP 75.00</td><td>Rejected</td><td>2026-12-03 14:30:21<br>2026-12-03 14:30:21</td><td>Treasurer Test<br>Reference does not match receipt</td><td><a href="../payment-proof.php?id=1" target="_blank" rel="noopener">View receipt</a></td></tr></tbody></table><a class="btn btn-sm btn-outline-secondary" href="?q=&amp;submission_page=1">1</a></div><h2 class="h5 mt-4">Payment history</h2><div class="workflow-card table-responsive"><table class="table"><thead><tr><th>Transaction / request</th><th>Certificate / identities</th><th>Received / required</th><th>Receipt / date / method</th><th>Treasurer / reversal</th><th>Correction</th></tr></thead><tbody>
+<tr><td>PAY-5519c69374c4e32c8fd9bae2<br>CERT-2026-D641891DF6</td><td>Barangay Clearance<br>Requester #4 / beneficiary #4</td><td>75.00 / 75.00</td><td>GCASH-1234567890000010<br><a href="../payment-proof.php?id=2" target="_blank" rel="noopener">View payment proof</a><br>2026-12-03 14:30:21 · gcash</td><td>Treasurer Test<br>Confirmed; reversal none</td><td></td></tr><tr><td>PAY-f0f8ed553fd77dff2addf5a2<br>CERT-2026-CE7EF0665C</td><td>Barangay Clearance<br>Requester #4 / beneficiary #4</td><td>75.00 / 75.00</td><td>pay_fixture9<br>2026-12-03 14:30:21 · card</td><td>PayMongo (automatic)<br>Confirmed; reversal none</td><td></td></tr><tr><td>PAY-40d295e0ee34b222ed1b3606<br>CERT-2026-C5D30975CC</td><td>Barangay Clearance<br>Requester #4 / beneficiary #4</td><td>75.00 / 75.00</td><td>pay_fixture8<br>2026-12-03 14:30:21 · gcash</td><td>PayMongo (automatic)<br>Confirmed; reversal none</td><td></td></tr><tr><td>PAY-03a5d730f6d8979347b59b65<br>CERT-2026-EC12409338</td><td>Barangay Clearance<br>Requester #4 / beneficiary #4</td><td>75.00 / 75.00</td><td>CASH-LATE-7<br>2026-12-03 14:30:21 · cash</td><td>Treasurer Test<br>Confirmed; reversal none</td><td></td></tr><tr><td>PAY-20a4582ad485429692a248d5<br>CERT-2026-E60814EC87</td><td>Barangay Clearance<br>Requester #4 / beneficiary #2</td><td>50.00 / 50.00</td><td>REP-OR-CORRECTED<br>2026-12-03 14:30:21 · cash</td><td>Treasurer Test<br>Confirmed; reversal none</td><td></td></tr><tr><td>PAY-95b3bafd2924711e0cbead0f<br>CERT-2026-E60814EC87</td><td>Barangay Clearance<br>Requester #4 / beneficiary #2</td><td>50.00 / 50.00</td><td>REP-OR<br>2026-12-03 14:30:21 · cash</td><td>Treasurer Test<br>Reversed</td><td></td></tr><tr><td>PAY-5e78868c83643f0a40e0f414<br>CERT-2026-E30EA3AAB1</td><td>Barangay Clearance<br>Requester #4 / beneficiary #4</td><td>50.00 / 50.00</td><td>TEST-OR-1<br>2026-12-03 14:30:21 · cash</td><td>Treasurer Test<br>Confirmed; reversal none</td><td></td></tr></tbody></table><a class="btn btn-sm" href="?q=&amp;history_page=1">1</a></div>
+<h2 class="h5">Pending correction/reversal requests</h2><section class="workflow-card table-responsive"><h2 class="h5">Rejected or unverified payment attempts</h2><table class="table"><thead><tr><th>Date</th><th>Request</th><th>Staff</th><th>Reason</th></tr></thead><tbody><tr><td>2026-12-03 14:30:21</td><td>CERT-2026-CE7EF0665C</td><td>#4</td><td>Invalid or duplicate payment attempt</td></tr><tr><td>2026-12-03 14:30:21</td><td>CERT-2026-C5D30975CC</td><td>#4</td><td>Invalid or duplicate payment attempt</td></tr><tr><td>2026-12-03 14:30:21</td><td>CERT-2026-F70906E513</td><td>#4</td><td>Invalid or duplicate payment attempt</td></tr><tr><td>2026-12-03 14:30:21</td><td>CERT-2026-E60814EC87</td><td>#4</td><td>Invalid or duplicate payment attempt</td></tr><tr><td>2026-12-03 14:30:21</td><td>CERT-2026-E60814EC87</td><td>#4</td><td>Invalid or duplicate payment attempt</td></tr><tr><td>2026-12-03 14:30:21</td><td>CERT-2026-E30EA3AAB1</td><td>#4</td><td>Invalid or duplicate payment attempt</td></tr><tr><td>2026-12-03 14:30:21</td><td>CERT-2026-E30EA3AAB1</td><td>#4</td><td>Invalid or duplicate payment attempt</td></tr><tr><td>2026-12-03 14:30:21</td><td>CERT-2026-E30EA3AAB1</td><td>#4</td><td>Invalid or duplicate payment attempt</td></tr></tbody></table><a class="btn btn-sm" href="?q=&amp;rejected_page=1">1</a></section>
+</div></main><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="http://127.0.0.1:8769/assets/js/core/logger.js"></script>
+<script src="http://127.0.0.1:8769/assets/js/core/http.js"></script>
+<script src="http://127.0.0.1:8769/assets/js/components/theme.js"></script>
+<script src="http://127.0.0.1:8769/assets/js/components/sidebar.js"></script>
+<script src="http://127.0.0.1:8769/assets/js/components/actions.js"></script>
+<script src="http://127.0.0.1:8769/assets/js/pages/governance.js"></script>
+</body></html>

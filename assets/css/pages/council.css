@@ -1,0 +1,31 @@
+.council-chart { padding: 2.5rem 1.5rem; border-radius: 24px; background: linear-gradient(110deg, #d0ffdc, #9bbfff); color: #123e43; }
+.council-heading { display: flex; justify-content: center; align-items: center; gap: 1.5rem; text-align: center; margin-bottom: 3rem; }
+.council-heading img { border-radius: 50%; object-fit: cover; }
+.council-heading p { text-transform: uppercase; letter-spacing: .16em; font-size: .75rem; font-weight: 700; margin-bottom: .4rem; }
+.council-heading h2 { text-transform: uppercase; font-weight: 800; font-size: clamp(1.4rem, 3vw, 2.5rem); margin: 0; }
+.council-heading h3 { color: #155290; font-size: clamp(1.1rem, 2vw, 1.8rem); margin: .4rem 0 0; font-weight: 700; }
+.council-row { position: relative; display: grid; gap: 2rem 1.25rem; }
+.council-lead { grid-template-columns: minmax(0, 360px); justify-content: center; padding-bottom: 3rem; }
+.council-support { grid-template-columns: repeat(2, minmax(0, 360px)); justify-content: space-between; padding-bottom: 3rem; }
+.council-lead::after, .council-support::after { content: ''; position: absolute; width: 2px; background: #326269; top: 0; bottom: 0; left: 50%; }
+.council-support::before { content: ''; position: absolute; height: 2px; background: #326269; left: 15%; right: 15%; top: 40px; }
+.council-members { grid-template-columns: repeat(4, minmax(0, 1fr)); padding-top: 2rem; border-top: 2px solid #326269; }
+.council-person { position: relative; z-index: 1; display: flex; align-items: center; gap: .65rem; padding: .7rem .85rem .7rem .5rem; border-radius: 24px; color: white; background: #007e85; box-shadow: 0 6px 16px #155b6b18; min-width: 0; }
+.council-members .council-person::before { content: ''; position: absolute; height: 2rem; width: 2px; background: #326269; bottom: 100%; left: 50%; }
+.council-avatar { width: 58px; height: 58px; flex-shrink: 0; border-radius: 50%; border: 3px solid #e7fff2; object-fit: cover; background: #d9f3e7; }
+.council-placeholder { display: grid; place-items: center; color: #23766b; font-size: 2rem; }
+.council-copy { min-width: 0; }
+.council-copy h4 { font-size: 1rem; font-weight: 800; margin: 0 0 .15rem; overflow-wrap: anywhere; }
+.council-copy p { font-size: .85rem; margin: 0; }
+.council-copy small { display: block; font-size: .7rem; line-height: 1.5; }
+.council-term { margin-top: .45rem; }
+.council-status { display: inline-block; background: #fff0bd; color: #684700; border-radius: 6px; padding: .15rem .4rem; font-size: .7rem; margin-top: .4rem; }
+[data-bs-theme="dark"] .council-chart { background: linear-gradient(110deg, #193d32, #203c5b); color: #e3f8ec; }
+[data-bs-theme="dark"] .council-heading h3 { color: #9ecaff; }
+@media (max-width: 991.98px) { .council-members { grid-template-columns: repeat(2, minmax(0, 1fr)); } .council-support { gap: 2rem; } }
+@media (max-width: 575.98px) {
+  .council-chart { padding: 1.5rem 1rem; }
+  .council-heading { flex-direction: column; gap: 1rem; margin-bottom: 2rem; }
+  .council-row { grid-template-columns: minmax(0, 1fr); gap: 1rem; padding: 0; margin-top: 1rem; border: 0; }
+  .council-row::before, .council-row::after, .council-members .council-person::before { display: none; }
+}

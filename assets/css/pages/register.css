@@ -1,0 +1,9 @@
+.registration-page { min-height: 100vh; background: linear-gradient(135deg, #15291d, #246338 65%, #318044); }
+.registration-header, .registration-back { color: #fff; }
+.registration-header .theme-btn { background: #ffffff20; color: #fff; }
+.registration-page .card { background: var(--surface); color: var(--text); }
+.registration-page .form-control, .registration-page .form-select { min-height: 44px; border: 1px solid var(--border); border-radius: 7px; background-color: var(--surface); color: var(--text); }
+.registration-page .form-label { min-height: 1.4em; }
+.registration-page .form-control[readonly] { background: var(--bg); }
+.registration-page .form-text { color: var(--muted); font-size: .75rem; }
+.registration-page .form-control:focus, .registration-page .form-select:focus { border-color: var(--primary-dark); box-shadow: 0 0 0 3px var(--primary-light); }

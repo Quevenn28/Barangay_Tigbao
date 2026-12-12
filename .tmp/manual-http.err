@@ -1,0 +1,300 @@
+[Tue Dec  1 19:44:51 2026] PHP 8.2.12 Development Server (http://127.0.0.1:8767) started
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55321 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55321 [302]: GET /admin/staff.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55321 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55322 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55322 [302]: GET /track.php?tracking=LEGACY-TEST
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55322 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55323 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55323 [400]: POST /admin/login.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55323 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55324 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55324 [200]: GET /admin/login.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55324 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55326 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55326 [302]: POST /admin/login.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55326 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55329 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55329 [200]: GET /admin/login.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55329 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55331 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55331 [302]: POST /admin/login.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55331 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55333 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55333 [200]: GET /admin/login.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55333 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55335 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55335 [302]: POST /admin/login.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55335 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55337 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55337 [200]: GET /login.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55337 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55339 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55339 [302]: POST /login.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55339 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55341 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55341 [200]: GET /admin/dashboard.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55341 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55343 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55343 [200]: GET /admin/staff.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55343 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55346 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55346 [200]: GET /admin/masterlist.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55346 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55348 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55348 [200]: GET /admin/resident-import.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55348 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55350 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55350 [200]: GET /admin/payments.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55350 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55352 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55352 [200]: GET /admin/processing.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55352 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55354 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55354 [200]: GET /admin/financials.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55354 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55356 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55356 [200]: GET /admin/requests.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55356 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55358 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55358 [200]: GET /admin/residents.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55358 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55360 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55360 [200]: GET /admin/resident-applications.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55360 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55362 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55362 [200]: GET /admin/logs.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55362 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55364 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55364 [200]: GET /admin/analytics.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55364 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55367 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55367 [200]: GET /admin/settings.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55367 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55369 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55369 [200]: GET /admin/reports.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55369 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55371 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55371 [200]: GET /admin/announcements.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55371 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55373 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55373 [200]: GET /admin/council.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55373 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55375 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55375 [403]: GET /admin/staff.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55375 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55377 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55377 [403]: GET /admin/settings.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55377 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55379 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55379 [403]: GET /admin/resident-import.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55379 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55381 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55381 [403]: GET /admin/residents.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55381 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55383 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55383 [403]: GET /admin/requests.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55383 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55385 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55385 [403]: GET /admin/processing.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55385 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55387 Accepted
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55387 [403]: GET /admin/financials.php
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55387 Closing
+[Tue Dec  1 19:45:31 2026] 127.0.0.1:55389 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55389 [403]: GET /admin/print-certificate.php?id=3
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55389 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55391 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55391 [403]: GET /admin/staff.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55391 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55393 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55393 [403]: GET /admin/payments.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55393 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55395 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55395 [403]: GET /admin/masterlist.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55395 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55397 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55397 [403]: GET /admin/requests.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55397 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55399 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55399 [403]: GET /admin/resident-import.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55399 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55401 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55401 [403]: GET /admin/settings.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55401 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55403 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55403 [200]: GET /admin/payments.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55403 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55405 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55405 [200]: GET /admin/processing.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55405 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55407 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55407 [200]: GET /admin/print-certificate.php?id=3
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55407 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55409 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55409 [403]: GET /admin/print-certificate.php?id=3
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55409 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55411 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55411 [403]: GET /admin/print-certificate.php?id=6
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55411 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55413 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55413 [302]: GET /admin/payments.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55413 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55414 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55414 [200]: GET /dashboard.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55414 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55416 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55416 [200]: GET /request.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55416 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55419 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55419 [200]: GET /my-requests.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55419 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55421 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55421 [200]: GET /profile.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55421 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55424 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55424 [200]: GET /notifications.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55424 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55426 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55426 [200]: GET /my-reports.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55426 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55428 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55428 [200]: GET /report.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55428 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55430 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55430 [200]: GET /track.php?tracking=LEGACY-TEST
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55430 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55433 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55433 [200]: GET /track.php?tracking=CERT-2026-9B9AE46D52
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55433 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55435 Accepted
+[Tue Dec  1 19:45:32 2026] Invalid CSRF token.
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55435 [200]: POST /admin/payments.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55435 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55437 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55437 [200]: GET /admin/processing.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55437 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55439 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55439 [200]: GET /admin/payments.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55439 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55441 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55441 [403]: POST /admin/payments.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55441 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55443 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55443 [200]: POST /admin/staff.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55443 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55445 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55445 [200]: GET /admin/financials.php?from=2026-12-01&to=2026-12-01&staff=4&type=barangay_clearance&event=payment&status=released
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55445 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55447 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55447 [200]: GET /admin/financials.php?from=not-a-date
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55447 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55449 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55449 [200]: GET /admin/dashboard.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55449 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55451 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55451 [200]: GET /admin/payments.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55451 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55453 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55453 [200]: GET /admin/processing.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55453 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55455 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55455 [200]: GET /request.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55455 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55457 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55457 [200]: GET /request.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55457 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55459 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55459 [302]: POST /request.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55459 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55461 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55461 [200]: GET /admin/payments.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55461 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55463 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55463 [200]: GET /admin/processing.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55463 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55465 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55465 [200]: GET /payment.php?id=13&returned=1
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55465 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55467 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55467 [404]: GET /payment.php?id=1
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55467 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55469 Accepted
+[Tue Dec  1 19:45:32 2026] Invalid request. Please reload and try again.
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55469 [200]: POST /payment.php?id=13
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55469 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55471 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55471 [400]: POST /paymongo-webhook.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55471 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55472 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55472 [200]: GET /admin/payments.php?q=CERT-2026-1163E37594
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55472 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55474 Accepted
+[Tue Dec  1 19:45:32 2026] Enter the checkout session ID from the PayMongo dashboard.
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55474 [200]: POST /admin/payments.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55474 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55476 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55476 [200]: GET /admin/payments.php?q=CERT-2026-1163E37594
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55476 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55478 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55478 [200]: GET /admin/payments.php?q=CERT-2026-2684CD4EB0
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55478 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55480 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55480 [302]: POST /admin/payments.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55480 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55482 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55482 [200]: GET /admin/settings.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55482 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55484 Accepted
+[Tue Dec  1 19:45:32 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55484 [200]: POST /admin/settings.php
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55484 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55486 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55486 [200]: GET /payment.php?id=15
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55486 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55488 Accepted
+[Tue Dec  1 19:45:32 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Tue Dec  1 19:45:32 2026] Invalid request. Please reload and try again.
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55488 [200]: POST /payment.php?id=15
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55488 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55490 Accepted
+[Tue Dec  1 19:45:32 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55490 [303]: POST /payment.php?id=15
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55490 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55492 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55492 [200]: GET /payment.php?id=15
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55492 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55494 Accepted
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55494 [200]: GET /payment-proof.php?id=3
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55494 Closing
+[Tue Dec  1 19:45:32 2026] 127.0.0.1:55496 Accepted
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55496 [200]: GET /payment-proof.php?id=3
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55496 Closing
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55498 Accepted
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55498 [404]: GET /payment-proof.php?id=3
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55498 Closing
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55500 Accepted
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55500 [404]: GET /payment-proof.php?id=3
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55500 Closing
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55502 Accepted
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55502 [200]: GET /admin/payments.php?q=CERT-2026-5BBAEDAD7F
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55502 Closing
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55504 Accepted
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55504 [302]: POST /admin/payments.php
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55504 Closing
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55506 Accepted
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55506 [200]: GET /payment.php?id=15
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55506 Closing
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55508 Accepted
+[Tue Dec  1 19:45:33 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55508 [303]: POST /payment.php?id=15
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55508 Closing
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55510 Accepted
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55510 [302]: POST /admin/payments.php
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55510 Closing
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55512 Accepted
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55512 [200]: GET /admin/payments.php?q=CERT-2026-5BBAEDAD7F
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55512 Closing
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55514 Accepted
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55514 [200]: GET /payment.php?id=15
+[Tue Dec  1 19:45:33 2026] 127.0.0.1:55514 Closing

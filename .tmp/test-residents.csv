@@ -1,0 +1,4 @@
+resident_id,first_name,middle_name,last_name,suffix,date_of_birth,sex,purok,address,contact_number,email,residency_status
+TEST-BEN,Beneficiary,,Resident,,1980-01-02,Female,"Purok 1","Test address",,,active
+TEST-BEN,Beneficiary,,Resident,,1980-01-02,Female,"Purok 1","Test address",,,active
+TEST-INVALID,Beneficiary,,Resident,,2999-01-01,Female,"Purok 1","Test address",,,active

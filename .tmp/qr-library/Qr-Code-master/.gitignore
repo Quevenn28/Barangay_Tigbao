@@ -1,0 +1,13 @@
+# Composer
+/vendor
+# VS Code configs
+/.vscode
+# PHP CS Fixer cache
+/.php_cs.cache
+
+
+/qrcode.svg
+/test
+/test.php
+/test.htm
+/CliProgressBar.php

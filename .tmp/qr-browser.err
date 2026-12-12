@@ -1,0 +1,15 @@
+[17592:15140:1202/151859.016:ERROR:components\os_crypt\async\browser\os_crypt_win.cc:63] Failed to encrypt: The system cannot find the file specified. (0x2)
+[17592:19840:1202/151859.052:ERROR:chrome\installer\util\google_update_settings_win.cc:272] Failed opening key Software\Google\Update\ClientStateMedium\{8A69D345-D564-463c-AFF1-A69D9E530F96} to set usagestats; result: 5
+[17592:13144:1202/151859.115:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:100] Encryption is not available.
+[17592:27380:1202/151859.120:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:100] Encryption is not available.
+[17592:15140:1202/151859.204:ERROR:content\browser\gpu\gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=-1073741790
+[17592:19840:1202/151859.206:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:157] Failed to open persistent cache files in directory "C:\xampp\htdocs\barangayconnect\.tmp\chrome-qr-test2\GPUPersistentCache\DawnGraphiteCache\NDWEEXLJMJ6C2FVOJVYE645YJQVCYHRX", error: 0: The process cannot access the file because it is being used by another process. (0x20)
+[17592:15140:1202/151859.253:ERROR:content\browser\gpu\gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=-1073741790
+[17592:15140:1202/151859.267:ERROR:content\browser\gpu\gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=-1073741790
+[17592:5688:1202/151859.271:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:157] Failed to open persistent cache files in directory "C:\xampp\htdocs\barangayconnect\.tmp\chrome-qr-test2\GPUPersistentCache\DawnGraphiteCache\NDWEEXLJMJ6C2FVOJVYE645YJQVCYHRX", error: 0: The process cannot access the file because it is being used by another process. (0x20)
+[17592:15140:1202/151859.287:ERROR:content\browser\gpu\gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=-1073741790
+[17592:19684:1202/151859.287:ERROR:services\device\public\cpp\geolocation\system_geolocation_source_win.cc:124] Failed to create IAppCapability: Access is denied. (0x80070005)
+[17592:15140:1202/151859.302:ERROR:content\browser\gpu\gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=-1073741790
+[17592:11848:1202/151859.303:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:157] Failed to open persistent cache files in directory "C:\xampp\htdocs\barangayconnect\.tmp\chrome-qr-test2\GPUPersistentCache\DawnGraphiteCache\NDWEEXLJMJ6C2FVOJVYE645YJQVCYHRX", error: 0: The process cannot access the file because it is being used by another process. (0x20)
+[17592:15140:1202/151859.323:ERROR:content\browser\gpu\gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=-1073741790
+[17592:15140:1202/151859.323:FATAL:content\browser\gpu\gpu_data_manager_impl_private.cc:385] GPU process isn't usable. Goodbye.

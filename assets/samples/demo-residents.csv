@@ -1,0 +1,11 @@
+resident_id,first_name,middle_name,last_name,suffix,date_of_birth,sex,purok,address,contact_number,email,residency_status
+DEMO-001,Amelia,Reyes,Demo,,1990-03-15,Female,Purok 1,"Demo House 01, Barangay Tigbao",,amelia.demo@example.com,active
+DEMO-002,Benjamin,Santos,Demo,,1985-07-22,Male,Purok 2,"Demo House 02, Barangay Tigbao",,benjamin.demo@example.com,active
+DEMO-003,Clara,Mendoza,Demo,,1998-11-09,Female,Purok 3,"Demo House 03, Barangay Tigbao",,clara.demo@example.com,active
+DEMO-004,Daniel,Ramos,Demo,Jr.,1978-01-30,Male,Purok 1,"Demo House 04, Barangay Tigbao",,daniel.demo@example.com,active
+DEMO-005,Elena,,Demo,,2002-05-18,Female,Purok 2,"Demo House 05, Barangay Tigbao",,,active
+DEMO-006,Felix,Cruz,Demo,,1965-09-12,Male,Purok 3,"Demo House 06, Barangay Tigbao",,felix.demo@example.com,active
+DEMO-007,Gabriela,Torres,Demo,,1995-12-04,Female,Purok 1,"Demo House 07, Barangay Tigbao",,gabriela.demo@example.com,active
+DEMO-008,Hugo,Garcia,Demo,,1988-06-25,Male,Purok 2,"Demo House 08, Barangay Tigbao",,hugo.demo@example.com,active
+DEMO-009,Isabel,Flores,Demo,,2000-02-29,Female,Purok 3,"Demo House 09, Barangay Tigbao",,isabel.demo@example.com,active
+DEMO-010,Jamie,,Demo,,1993-08-16,Prefer not to say,Purok 1,"Demo House 10, Barangay Tigbao",,,active

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="800" y1="0" x2="800" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102531"/><stop offset=".48" stop-color="#42616A"/><stop offset=".72" stop-color="#A8AA91"/><stop offset="1" stop-color="#33472E"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="260" y1="90" x2="1050" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D0D8D5"/><stop offset=".3" stop-color="#728C91"/><stop offset=".7" stop-color="#263E49"/><stop offset="1" stop-color="#182D37"/>
+    </linearGradient>
+    <linearGradient id="field" x1="800" y1="520" x2="800" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78934F"/><stop offset="1" stop-color="#263C29"/>
+    </linearGradient>
+    <radialGradient id="sunlight" cx="0" cy="0" r="1" gradientTransform="matrix(0 310 -500 0 1240 460)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4DB99" stop-opacity=".9"/><stop offset="1" stop-color="#F4DB99" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="36"/></filter>
+    <pattern id="rows" width="160" height="38" patternTransform="skewY(-8)" patternUnits="userSpaceOnUse">
+      <path d="M0 8H160M0 27H160" stroke="#D0C57C" stroke-opacity=".44" stroke-width="4"/>
+      <path d="M0 18H160" stroke="#263C29" stroke-opacity=".58" stroke-width="8"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v760H0z"/>
+  <ellipse cx="1235" cy="458" fill="url(#sunlight)"/>
+  <g filter="url(#soft)" opacity=".72">
+    <path fill="#D6DFD9" d="M-90 190C-20 80 135 38 260 104c62-105 240-111 315-12 125-100 339-40 362 92 125-37 248 42 248 149 84 98 29 208-81 217H65C-63 505-118 333-90 190Z"/>
+    <path fill="#162C38" d="M340 93c91-93 263-73 300 29 124-105 332-52 343 84 122-21 230 68 217 183 90 111 9 214-112 220H430c-132-33-170-153-89-252-85-89-73-193-1-264Z"/>
+  </g>
+  <path fill="url(#cloud)" d="M-70 206c56-77 173-94 248-38 52-134 246-151 324-29 108-121 326-86 365 55 133-32 257 58 250 179 94 113 26 226-104 235H9C-94 544-137 325-70 206Z" opacity=".9"/>
+  <path fill="#162B37" d="M615 223c73-98 240-90 296 16 91-65 228-26 255 76 74 38 99 136 39 201H549c-56-92-24-233 66-293Z" opacity=".82"/>
+  <path fill="url(#field)" d="M0 536c305-57 587-48 824-13 259 39 498 37 776-30v267H0V536Z"/>
+  <path fill="url(#rows)" d="M0 535c305-57 587-48 824-13 259 39 498 37 776-30v267H0V535Z" opacity=".84"/>
+  <path d="M0 548c280-43 534-45 784-8 285 42 552 30 816-27" stroke="#E5DEAA" stroke-opacity=".55" stroke-width="5"/>
+  <path d="M0 608c279-38 515-34 765 0 299 41 553 34 835-19" stroke="#BCD082" stroke-opacity=".34" stroke-width="3"/>
+  <g stroke="#F5F1D2" stroke-linecap="round" opacity=".53">
+    <path d="m560 262-13 43M610 315l-14 48M1015 278l-13 42M1080 340l-12 39M375 332l-12 38M752 183l-10 32" stroke-width="3"/>
+  </g>
+  <path d="M1165 462c53-54 87-96 93-145 7 57 34 91 75 118" stroke="#FFF0B4" stroke-opacity=".62" stroke-width="7"/>
+</svg>

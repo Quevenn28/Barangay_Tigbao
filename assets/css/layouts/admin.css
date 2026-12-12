@@ -1,0 +1,214 @@
+:root {
+  --admin-sidebar-width: 260px;
+}
+
+.admin-sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 200;
+  display: flex;
+  width: var(--admin-sidebar-width);
+  min-height: 100vh;
+  flex-direction: column;
+  overflow-y: auto;
+  color: #b9c6b4;
+  background: #111111;
+  border-right: 1px solid rgba(67, 189, 75, 0.2);
+  transition: transform 0.25s ease;
+}
+
+.admin-sidebar-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(67, 189, 75, 0.24);
+}
+
+.admin-sidebar .sidebar-brand {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  align-items: center;
+  gap: 10px;
+  padding: 1.25rem;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.admin-sidebar .sidebar-brand:focus-visible,
+.admin-sidebar .nav-link-item:focus-visible,
+.admin-sidebar-close:focus-visible {
+  outline: 3px solid rgba(157, 242, 163, 0.75);
+  outline-offset: -3px;
+}
+
+.admin-brand-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.admin-sidebar .brand-name {
+  overflow: hidden;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.admin-sidebar .brand-context {
+  color: #a2b5a7;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.admin-sidebar-close {
+  display: none;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0.75rem;
+  color: #ffffff;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.5rem;
+}
+
+.admin-nav {
+  flex: 1;
+  padding: 0.85rem;
+}
+
+.admin-nav-section + .admin-nav-section {
+  margin-top: 0.25rem;
+}
+
+.admin-sidebar .nav-sec {
+  margin: 0;
+  padding: 0.75rem 1rem 0.25rem;
+  color: #6f7b6b;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.admin-nav-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.admin-sidebar .nav-link-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0.6rem 0.75rem;
+  margin-bottom: 4px;
+  color: #b9c6b4;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.admin-sidebar .nav-link-item:hover,
+.admin-sidebar .nav-link-item.active {
+  color: #ffffff;
+  background: rgba(67, 189, 75, 0.16);
+}
+
+.admin-sidebar .nav-link-item > i {
+  width: 20px;
+  flex: 0 0 20px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.admin-sidebar .nav-link-item.active {
+  box-shadow: inset 3px 0 0 var(--seal-green, #43bd4b);
+  font-weight: 700;
+}
+
+.admin-sidebar .badge-count {
+  min-width: 1.45rem;
+  padding: 0.1rem 0.42rem;
+  margin-left: auto;
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  background: #dc2626;
+  border-radius: 999px;
+}
+
+.admin-main,
+.main {
+  min-height: 100vh;
+  margin-left: var(--admin-sidebar-width);
+  background: var(--bg, #f6faf4);
+}
+
+.admin-topbar,
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 1.5rem;
+  background: var(--surface, #ffffff);
+  border-bottom: 1px solid var(--border, #dce8d7);
+}
+
+.admin-page,
+.page {
+  padding: 1.75rem;
+}
+
+@media (max-width: 768px) {
+  .admin-sidebar {
+    transform: translateX(-100%);
+    box-shadow: 12px 0 30px rgba(0, 0, 0, 0.24);
+  }
+
+  .admin-sidebar.open,
+  .admin-sidebar[data-sidebar-state="open"] {
+    transform: translateX(0);
+  }
+
+  .admin-sidebar-close {
+    display: inline-flex;
+  }
+
+  .admin-main,
+  .main {
+    margin-left: 0;
+  }
+
+  .admin-page,
+  .page {
+    padding: 1rem;
+  }
+
+  body.admin-nav-open {
+    overflow: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-sidebar,
+  .admin-sidebar .nav-link-item {
+    transition: none;
+  }
+}
